@@ -1,0 +1,33 @@
+---
+title: "Project Limitations"
+---
+
+While this interactive dashboard provides powerful insights into global earthquake behaviors and sensor reporting systems, data-driven narratives are fundamentally bound by the constraints of their underlying catalogs. When interpreting these visualizations, several critical systematic, physical, and temporal limitations must be taken into account.
+
+---
+
+### 1. Observational and Reporting Network Bias
+The fundamental limitation of any global earthquake catalog is that it maps **where human sensors are located** just as much as where the earth breaks. 
+
+**Sensor Density Disparities:** Regions with heavily funded, dense instrument arrays (such as Northern and Southern California) log thousands of micro-tremors ($M < 3.0$). In contrast, massive, rugged, or remote regions (such as sections of Alaska or deep oceanic trenches) lack the sensor proximity required to detect low-magnitude events. 
+
+**Artificial Activity Inflation:** This infrastructure imbalance creates a false impression of geographic volatility, making well-monitored zones look far more seismically active than under-instrumented zones on raw frequency maps.
+
+### 2. Empirical Formula Saturation
+The calculation methods (`magType`) used to quantify an earthquake's strength introduce strict mathematical boundaries into the data.
+
+**Scale Ceilings:** Regional scales like local magnitude ($ml$) and duration magnitude ($md$) are optimized for quick local reporting but suffer from physical "saturation." They are mathematically incapable of accurately measuring extreme high-energy events, flattening out early.
+
+**Algorithmic Switching:** While advanced wave-modeling scales like moment magnitude ($mww$) resolve massive fault ruptures correctly, they require complex computation and are rarely deployed for smaller tremors. Consequently, variations in average magnitudes across networks often reflect an agency's choice of calculation formula rather than changes in geological mechanics.
+
+### 3. Temporal Window Constraints
+The current dataset represents a compressed, short-term temporal snapshot (a 31-day monitoring window). 
+
+**Clustered Anomalies:** On a week-to-week scale, a single major tectonic event will trigger a cascade of hundreds of localized aftershocks or volcanic micro-swarms. In a short-term dataset, these localized sequences heavily skew global averages and daily frequencies.
+
+### 4. Boundary Artifacts from Data Engineering
+To make the data interpretable for dashboard interfaces, continuous physical metrics were categorized into engineered ordinal bins (`mag_ordinal` and `depth_ordinal`).
+
+**Rigid Thresholds:** Nature operates on a continuous spectrum, but binning introduces arbitrary boundaries. For example, an earthquake measuring $M = 3.9$ is grouped entirely differently than an event measuring $M = 4.0$, despite their physical characteristics being nearly identical. 
+
+**Loss of Variance:** While grouping events into discrete labels (*Minor*, *Light*, *Moderate*) makes interactive brushing and filtering highly performant across multiple dashboard charts, it naturally smooths over subtle continuous variances within those individual categories.

@@ -1,0 +1,28 @@
+---
+title: "The Mechanical Ceiling of Deep Earthquakes"
+---
+
+<script>
+  vegaEmbed('#chart1', 'charts/view1.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+  vegaEmbed('#chart2', 'charts/view2.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+</script>
+
+A common initial assumption in geophysics is that deeper earthquakes must be inherently more violent, given the immense structural energies required to fracture rock under massive mantle pressures. However, isolating the probability density profile of event sizes across different depths reveals a fascinating mechanical constraint.
+
+<div id="chart1"></div>
+*Figure 1: Global distribution of earthquake epicenters, mapping spatial patterns by depth categories to highlight the widespread footprint of shallow crustal activity against the highly confined nature of deep-focus events.*
+
+The global map of earthquake epicenters immediately reveals a stark geographical contrast: shallow earthquakes (yellow, 0–70 km) are omnipresent, tracing a massive, globally interconnected web of brittle fault lines. Deep-focus earthquakes (purple, >300 km), however, are geologically trapped. They cannot occur just anywhere; they are strictly confined to narrow subduction zones where cold oceanic slabs are actively forced down into the mantle. This spatial distribution provides our first clue: the vast majority of the planet's tectonic footprint is dominated by shallow activity, while deep Earth activity is restricted to highly specific, high-pressure environments.
+
+
+<div id="chart2"></div>
+*Figure 2: Probability density curves of earthquake magnitudes across distinct subterranean depth zones, illustrating the hyper-focused distribution and rigid intensity ceiling forced upon deep mantle events.*
+
+While the map shows where these events are trapped, the density profile reveals how depth fundamentally caps earthquake intensity. As we look into the deep Earth zone ($>300\text{ km}$), the extreme mantle heat and confining pressures compress the variance of earthquakes into a towering, hyper-focused spike centered around $M \approx 4.3$. Because the surrounding mantle is ductile and flows under stress, it acts as a mechanical ceiling.This leads us to a definitive conclusion: high-magnitude, catastrophic earthquakes are overwhelmingly a non-deep phenomenon. While deep slabs can occasionally trigger significant shocks, they lack the expansive, brittle network required to sustain the massive fault ruptures seen in the upper crust. The data clearly shows that as magnitude stretches past 6.0 and toward 8.0, the deep and intermediate curves flatten out to near zero. True megathrust and surface-rupturing giants require the rigid, cold environment of the shallow crust to accumulate and violently release that scale of energy.

@@ -1,0 +1,29 @@
+---
+title: "The Illusion of Global Volatility"
+---
+
+<script>
+  vegaEmbed('#chart3', 'charts/view3.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+  vegaEmbed('#chart4', 'charts/view4.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+</script>
+
+When tracking global seismicity on a day-to-day basis, the timeline appears highly volatile, punctuated by dramatic spikes in activity. Total daily event volumes regularly swing from a quiet baseline of roughly 170 tremors to sudden surges peaking near 300 recorded detections within a single 24-hour window. This volatility creates a powerful illusion that the planet experiences unpredictable, hyper-active "busy spells".
+
+<div id="chart3"></div>
+
+*Figure 3: Daily global earthquake frequencies and normalized magnitude distributions over a 31-day window, demonstrating that raw activity spikes do not correspond to changes in composition.*
+
+However, looking past the raw counts and normalising the daily composition reveals that the Earth's structural stress release is remarkably steady. On the quietest baselines and the busiest peaks alike, the global seismic "recipe" remains identical: Minor and Light events ($M < 4.0$) consistently dictate between 85% and 95% of the entire catalog's volume every single day. Activity spikes are never driven by a sudden global surge in major disasters. Instead, they are temporary administrative anomalies, fueled exclusively by localized micro-swarms or aftershock sequences cascading through a few highly instrumented regional fault networks. 
+
+<div id="chart4"></div>
+
+*Figure 4: Two-dimensional grid heatmap crossing calendar dates against standardized UTC hours of occurrence, revealing a uniform distribution devoid of systematic diurnal cycles.*
+
+This baseline consistency is reinforced when we analyze the catalog by the clock. When standardized to Coordinated Universal Time (UTC), the temporal grid displays a perfectly flat, uniform distribution across all 24 hours. There are no horizontal stripes or cyclical gaps, proving that earthquakes lack any global diurnal rhythm or time-of-day preference. They are purely stochastic events. This leads to a definitive conclusion: the dramatic fluctuations seen on modern dashboards are a visual trick of background noise. In reality, the fundamental pulse of global seismicity is stable, constant, and tightly balanced over time.

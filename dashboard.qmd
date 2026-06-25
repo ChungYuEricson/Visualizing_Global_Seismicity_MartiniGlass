@@ -1,0 +1,45 @@
+---
+title: "Spatio-Temporal Signatures"
+---
+
+<script>
+  vegaEmbed('#chart10', 'charts/view10.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+</script>
+
+Isolating individual earthquakes can make seismicity look like a chaotic collection of random breaks. However, stacking geographical locations against a synchronized time macro-grid reveals that the Earth's crust leaves highly patterned, predictable footprints over time.
+
+<div id="chart10"></div>
+
+*Figure 10: Interactive multi-view dashboard crossing a global epicenter projection against an hourly temporal bar chart and a regional calendar grid, enabling dynamic filtering of localized tectonic swarms.*
+
+When global seismic data is organized onto an interactive timeline, the deep relationship between geography and time structure becomes visible. The geographic map anchors the physical space, tracing out narrow plate margins and locked structural zones. Meanwhile, the regional matrix correlates these specific hot spots against dynamic calendar dates, proving that active fault zones do not release their energy smoothly. Instead, they ignite in distinct, localized clusters—swarms of minor tremors that illuminate a specific province for days before falling dormant again. 
+
+This regional volatility balances out perfectly across the day. When looking at the hourly distribution, the temporal variations smooth away into a flat, stochastic spread, reinforcing that global tectonic stress release operates at a constant baseline pace behind the local noise. By filtering the dataset by magnitude and day, this overview demonstrates that while an individual rupture is entirely unpredictable, the broader spatio-temporal systems of the planet follow stable and identifiable rules.
+
+---
+
+## Interactive Dashboard User Guide
+
+This multi-view visualization enables dynamic exploration of global earthquake patterns across geography, regional impact, and time of day. All three views are fully synchronized; filtering data in one component instantly isolates that subset across the other two.
+
+### 1. Global Map Exploration (*Events Scatter Global Map*)
+* **Spatial Cropping:** Click and drag your mouse anywhere on the map to draw a rectangular boundary box (a spatial brush). This immediately filters the timeline and the regional matrix to *only* display events that occurred inside that geographical window.
+* **Shifting the Window:** Click inside your drawn boundary box and drag it to shift your spatial filter across different tectonic fault lines. 
+* **Resetting:** Click once anywhere on the grey background map to clear your spatial filter and return to the global view.
+
+### 2. Temporal Analysis (*Daily Activity*)
+* **Hourly Filtering:** Click and drag horizontally across the bars of the UTC Hour chart. This allows you to isolate specific times of day, such as checking if micro-swarms occur during specific hours or looking at background noise signatures.
+* **Isolating Dates:** Click directly on a single bar to highlight a specific time slice. The global map and regional matrix will update to show exactly where those events broke.
+
+### 3. Regional Matrix Tracking (*Region vs Date*)
+* **Isolating Specific Regions:** Click on any circle or region name along the Y-axis to dim the rest of the chart and lock your view to that specific geographic territory. This updates the global map to show that region's precise fault lines and updates the hourly chart to show its daily stress rhythm.
+* **Resetting:** Double-click anywhere on the white space inside the matrix to clear your regional selection.
+
+### 4. Master Control Parameters
+* **The Day Slider:** Use the slider handle at the top of the dashboard to step through the dataset day-by-day. 
+    * Set the slider to **0** to view the aggregate baseline of the entire month.
+    * Slide to any integer (**1, 2, 3...**) to watch a chronological, day-by-day replay of seismic swarms as they erupted.
+* **Magnitude Legend Filter:** Click on any category box inside the "Magnitude Level" legend (e.g., *Minor*, *Light*, *Moderate*). The dashboard will hide all other categories, allowing you to instantly map where the hazardous events occurred versus background tremors. Click the legend item a second time to clear the filter.

@@ -1,0 +1,31 @@
+---
+title: "The Footprints of Measurement Systems"
+---
+
+<script>
+  vegaEmbed('#chart8', 'charts/view8.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+  vegaEmbed('#chart9', 'charts/view9.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+</script>
+
+While planetary stress release is a purely natural physical phenomenon, the structural data we use to evaluate it is deeply shaped by the mathematical frameworks and administrative boundaries of human recording systems. Dissecting the catalog by reporting networks and measurement types reveals that data patterns often reflect institutional thresholds rather than true geological anomalies.
+
+<div id="chart8"></div>
+
+*Figure 8: Distribution frequency of engineered magnitude categories across primary reporting networks, highlighting the operational divide between localized micro-seismic monitoring grids and global baseline tracking.*
+
+When observing how different networks capture events, a clear institutional signature emerges. Regional operations—such as Northern California, Southern California, and Texas—are highly optimized for local micro-seismicity, capturing massive columns of minor tremors ($M < 4.0$) that map out active regional fault strands in high resolution. In stark contrast, the USGS National Earthquake Information Center acts as a heavy tectonic filter. Because global instruments rely on waves traversing continental distances, their operational baselines naturally screen out the background noise of micro-tremors, capturing instead the intermediate, light, and moderate events that drive macro-scale energy budgets. 
+
+<div id="chart9"></div>
+
+*Figure 9: Matrix crossing average calculated magnitudes against reporting networks and magnitude types, illustrating how specialized tracking agencies deploy custom mathematical formulas to satisfy different monitoring mandates.*
+
+This reporting architecture becomes clear when looking at the specific math behind calculation types (`magType`). Local magnitude ($ml$, the classic Richter scale) and duration magnitude ($md$) dominate regional networks like Alaska (`av`) and California (`nc`), indicating that these scales are commonly used for small, nearby events. 
+
+Conversely, advanced wave modeling techniques like short-period body waves ($mb$) and moment magnitude calculations ($mww$) are clustered heavily under the USGS (`us`) network, yielding significantly higher average magnitudes. This proves that a sudden shift in magnitude profiles on a monitoring dashboard is frequently a programmatic artifact—the result of the data system dynamically switching from quick, regional formulas to computationally heavy global wave assessments as a major event unfolds.

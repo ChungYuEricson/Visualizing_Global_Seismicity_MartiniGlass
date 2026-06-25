@@ -1,0 +1,12 @@
+---
+title: "Data Sources & References"
+---
+
+The interactive visualizations and data narratives across this project are constructed from standardized global seismicity catalogs and academic engineering datasets. Below are the core reference materials, open-source data deposits, and foundational computational files utilized in this analysis.
+
+---
+
+* **USGS Earthquake Hazards Program**
+  * **Dataset:** Advanced National Seismic System (ANNEIC) Comprehensive Catalog
+  * **Description:** Continuous global seismic trigger logs recording event locations (latitude, longitude), focal depth (km), reporting network origin, measurement methodologies (`magType`), and estimated geometric errors.
+  * **Access Link:** [USGS Earthquake Catalog API](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php)

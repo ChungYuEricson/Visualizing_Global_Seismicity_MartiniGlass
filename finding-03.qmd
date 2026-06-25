@@ -1,0 +1,40 @@
+---
+title: "The Illusion of Regional Activity"
+---
+
+<script>
+  vegaEmbed('#chart5', 'charts/view5.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+  vegaEmbed('#chart6', 'charts/view6.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+
+  vegaEmbed('#chart7', 'charts/view7.json', {
+    renderer: 'svg',
+    actions: false,
+  })
+</script>
+
+An earthquake dashboard reflects the spatial placement of human physical instruments just as much as it reflects true planetary geology. By looking closely at how our monitoring networks operate, we discover that what looks like a higher rate of natural activity in certain parts of the world is often just an illusion created by the uneven density of our sensor technology.
+
+<div id="chart5"></div>
+
+*Figure 5: Normalized magnitude distributions across binned station count categories, illustrating how denser sensor counts artificially inflate the volume of detected micro-earthquakes.*
+
+When we analyze the types of earthquakes caught by different network setups, a severe detection bias emerges. In areas heavily crowded with monitoring hardware—allowing an event to trigger a high station count (more than 20 sensors)—tiny micro-earthquakes ($M < 3.0$, level D) flood the data, making up roughly 60% to 65% of all recorded events. Conversely, when an event hits a sparse tracking zone where fewer than 5 stations pick up the signal, those same micro-tremors comprise a tiny fraction of the data. Small earthquakes happen everywhere, but they slip entirely under the radar in under-instrumented regions, revealing that our catalog completeness fluctuates drastically by geography.
+
+<div id="chart6"></div>
+
+*Figure 6: Average calculated monitoring quality scores across different global geographic regions, revealing steep infrastructure disparities between legacy networks and vast, remote terrains.*
+
+This baseline infrastructure gap becomes highly obvious when comparing historical investment across regions. Thanks to decades of dense sensor deployments, networks covering California achieve peak quality scores. Meanwhile, rugged, isolated, or massive terrains like Alaska yield significantly lower average monitoring scores. This disparity creates a profound distortion: because California's grid catches down to magnitude 1.0 while Alaska misses three out of four tiny tremors, direct comparisons of raw activity rates between these two regions are fundamentally skewed. 
+
+<div id="chart7"></div>
+
+*Figure 7: Variance and distribution shape of magnitude measurement errors across different azimuthal station gap levels, showing the precision cost of poor network geometry.*
+
+Beyond missing events entirely, a sparse grid also limits the quality of the measurements we do manage to save. When an earthquake is completely surrounded by a tight, well-distributed array of sensors (a "high" gap level), the resulting magnitude error is low and steady. However, as the station layout degrades to a "poor" azimuthal gap—meaning sensors are only positioned on one side of the fault line—the median magnitude error variance increases significantly. While heavy, hazardous earthquakes ($M > 5.0$) are powerful enough to trigger alarms universally across all settings, our baseline data maps "where we are looking" just as much as "where the ground is breaking".

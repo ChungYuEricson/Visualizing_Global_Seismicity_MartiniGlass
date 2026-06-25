@@ -1,0 +1,81 @@
+---
+title: "Introduction"
+---
+
+# **Visualizing Global Seismicity:** An Interactive Analysis of Tectonic Patterns
+## Introduction
+Every day, the Earth’s crust cracks, shifts, and vibrates, sending thousands of seismic signals pulsing through the globe. But what we actually see on an earthquake dashboard is not a raw, objective feed of planetary activity, it is a carefully filtered picture shaped by tectonic architecture and human engineering.
+
+This project explores a month of global seismic data from the U.S. Geological Survey (USGS) to uncover the hidden relationships between an earthquake's physical dimensions, its geographic destructive potential, and the institutional lenses through which we observe them. By transitioning from static charts to an interactive scrollytelling experience, this analysis allows us to peel back the layers of seismic monitoring and see how data science maps the pulse of our planet.
+
+## The Dataset
+
+This analysis utilizes a comprehensive, global seismic archive provided by the U.S. Geological Survey (USGS), capturing all recorded seismic events over a 30-day window. The data serves as a real-time ledger of the planet's shifting crust, documenting everything from micro-tremors triggered by local faults to catastrophic, high-magnitude rumbles along major plate boundaries.
+
+While the raw data logs extensive telemetry for network quality control, this story filters out the technical noise to isolate a few critical attributes that directly dictate environmental hazard and institutional visibility:
+
+#### Spatial & Core Structural Attributes
+**latitude & longitude:** These spatial coordinates form the baseline of our geographic analysis. They map the precise epicenters of seismic activity, drawing clear visual boundaries between seismically silent continental interiors and hyper-active zones like the Circum-Pacific "Ring of Fire" and the Mid-Atlantic Ridge.
+
+**mag (Magnitude):** The fundamental measurement of energy released at the earthquake's source. This quantitative attribute serves as our primary sorting mechanism, allowing us to differentiate harmless planetary background micro-tremors from severe, high-stakes natural disasters.
+
+**depth:** The vertical coordinate tracking how far below the Earth's surface (in kilometers) a fault rupture occurred. Depth is crucial for understanding subterranean pressure and thermal mechanics, illustrating how the physical structure of the Earth's layers shackles deep earthquake intensity.
+
+**time:** The sequential temporal timestamp of each earthquake event (standardized to UTC). This attribute enables the evaluation of daily volatility and temporal rhythms, testing whether global activity spikes are driven by systematic cycles or localized aftershock swarms.
+
+#### Engineered & Institutional Attributes
+**net / locationSource (Network Code):** The identifier for the specific reporting seismic network that detected and processed the event. This allows us to uncover reporting discrepancies between highly localized, high-resolution regional operations (like California networks) and expansive, global observation networks.
+
+**nst (Number of Seismic Stations):** The total count of unique sensors that recorded the waveform telemetry for a single event. This metric is a direct indicator of local monitoring infrastructure density, revealing how instrument availability heavily influences data completeness.
+
+**gap (Azimuthal Gap):** The largest angular separation (in degrees) between adjacent monitoring stations relative to the epicenter. A smaller gap signifies excellent geometric coverage surrounding the fault, whereas a large gap introduces geometric instability, directly widening measurement uncertainty and magnitude errors.
+
+## Dataset Information
+
+**Dataset:** USGS Earthquake Data (All Earthquakes, Past Month)  
+**Source:** U.S. Geological Survey (USGS)  
+**URL:** [https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.csv](https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.csv)  
+**License:** U.S. Public Domain  
+**Date Accessed:** October 23, 2025  
+**Time Period:** Past 30 days
+
+| Attribute Name | Attribute Type | Data Semantics | Cardinality |
+| :--- | :--- | :--- | :---: |
+| **time** | Quantitative (Sequential, Temporal) | Timestamp of earthquake occurrence in ISO 8601 format | 6,281 |
+| **latitude** | Quantitative (Sequential) | Spatial coordinate (°), range: ~–65.6 to 85.1 | 5,074 |
+| **longitude** | Quantitative (Sequential) | Spatial coordinate (°), range: ~–179.9 to 179.9 | 5,265 |
+| **depth** | Quantitative (Sequential) | Depth below Earth’s surface (km), range: approx –3.2 to 643.1 | 3,330 |
+| **mag** | Quantitative (Sequential) | Earthquake magnitude on a standard scale, range: approx –2.1 to 7.6 | 492 |
+| **magType** | Categorical (Nominal) | Type of magnitude calculation | 7 |
+| **nst** | Quantitative (Sequential) | Number of seismic stations that recorded the event | 146 |
+| **gap** | Quantitative (Sequential) | Largest azimuthal gap between adjacent stations (°) | 319 |
+| **dmin** | Quantitative (Sequential) | Horizontal distance from epicenter to nearest station (°) | 4,440 |
+| **rms** | Quantitative (Sequential) | Root-mean-square travel time residual (s) | 159 |
+| **net** | Categorical (Nominal) | Network code of contributing organization | 12 |
+| **id** | Categorical (Nominal) | Unique identifier for each earthquake event | 6,281 |
+| **updated** | Quantitative (Sequential, Temporal) | Timestamp of last data update (ISO 8601) | 6,281 |
+| **place** | Categorical (Nominal) | Human-readable text description of location | 3,334 |
+| **type** | Categorical (Nominal) | Type of seismic event (e.g., earthquake, quarry blast, explosion) | 3 |
+| **horizontalError** | Quantitative (Sequential) | Uncertainty estimate of horizontal position (km) | 1,885 |
+| **depthError** | Quantitative (Sequential) | Uncertainty estimate of depth (km) | 2,415 |
+| **magError** | Quantitative (Sequential) | Uncertainty estimate of magnitude | 2,165 |
+| **magNst** | Quantitative (Sequential) | Number of stations used to calculate magnitude | 208 |
+| **status** | Categorical (Ordinal) | Review status: automatic < reviewed | 2 |
+| **locationSource** | Categorical (Nominal) | Network code for original location determined | 12 |
+| **magSource** | Categorical (Nominal) | Network code for original magnitude determined | 12 |
+| **mag_ordinal** | Categorical (Ordinal) | Categorized magnitude (Minor to Major) | 5 |
+| **depth_ordinal** | Categorical (Ordinal) | Categorized depth levels | 4 |
+| **gap_level** | Categorical (Ordinal) | Binned azimuthal gap level | 4 |
+
+## Impact and Utility
+
+The purpose of this analysis is to help data scientists, emergency planners, and climate communicators look past raw earthquake counts and understand the underlying physics and structural biases inherent in geospatial hazard data. To guide our journey through the data, this story addresses three critical questions:
+
+### 1. The Spatial Dimension: How do geographic coordinates relate to true tectonic structures and seismic hazard concentration?
+We map precise epicenter coordinates and magnitude distributions to verify that global seismic risk is strictly localized along major plate boundaries, such as the Circum-Pacific Belt , while verifying how seismic profiles drop off into absolute silence within continental interiors.
+
+### 2. The Physical Profile: How do mechanical depth constraints shackle the release of earthquake magnitude?
+We evaluate continuous depth against magnitude distributions to uncover subterranean physical limitations. This helps identify how shallow crustal failures hold the monopoly on severe, destructive events, whereas extreme heat and confining pressure in the deep earth plastically constrain maximum earthquake intensity.
+
+### 3. The Observational Filter: How does local monitoring network infrastructure systematically distort our interpretation of global seismicity rates?
+We cross-examine station quantities, azimuthal sensor gaps, and network organizations to expose severe detection completeness biases. This reveals how differences in recorded tremor rates between regions are frequently artifacts of baseline infrastructure density rather than actual underlying geology.
